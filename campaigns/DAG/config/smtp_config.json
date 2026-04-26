@@ -1,0 +1,668 @@
+[
+  {
+    "host": "smtp.talktalk.net",
+    "port": 587,
+    "user": "pmcfaul@talktalk.net",
+    "pass": "Teignmouth1",
+    "fromEmail": "pmcfaul@talktalk.net",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "mail4tax.com",
+    "port": 587,
+    "user": "305612115@mail4tax.com",
+    "pass": "Ahmed@1020",
+    "fromEmail": "305612115@mail4tax.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwq11@meantinc.com",
+    "pass": "abc11",
+    "fromEmail": "tzzwq11@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "aac122@meantinc.com",
+    "pass": "rF410Et",
+    "fromEmail": "aac122@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwqq25@meantinc.com",
+    "pass": "abc25",
+    "fromEmail": "tzzwqq25@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "caucer1997@meantinc.com",
+    "pass": "CauCer1997",
+    "fromEmail": "caucer1997@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "hdlhkmj@sina.com",
+    "pass": "750502",
+    "fromEmail": "hdlhkmj@sina.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "jxr807@sina.com",
+    "pass": "83526259",
+    "fromEmail": "jxr807@sina.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "liukaikai2000@sina.com",
+    "pass": "5212659",
+    "fromEmail": "liukaikai2000@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "aa89_3c6@meantinc.com",
+    "pass": "rF410Et",
+    "fromEmail": "aa89_3c6@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "qv77bajc9nn@meantinc.com",
+    "pass": "9R9t7yKb_0hDyaF",
+    "fromEmail": "qv77bajc9nn@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "pdjnnaa2019@meantinc.com",
+    "pass": "Shati2019",
+    "fromEmail": "pdjnnaa2019@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "newmyanmarfoundation.info",
+    "port": 587,
+    "user": "it.support@newmyanmarfoundation.info",
+    "pass": "Anticoup2021",
+    "fromEmail": "it.support@newmyanmarfoundation.info",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzz29@meantinc.com",
+    "pass": "abc29",
+    "fromEmail": "tzz29@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "t800zz114@meantinc.com",
+    "pass": "bc123",
+    "fromEmail": "t800zz114@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwq51@meantinc.com",
+    "pass": "abc51",
+    "fromEmail": "tzzwq51@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "hb521@sina.com",
+    "pass": "810521",
+    "fromEmail": "hb521@sina.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "lywxz3p10j@meantinc.com",
+    "pass": "iAMmuslim123",
+    "fromEmail": "lywxz3p10j@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "liuloulin2006@sina.com",
+    "pass": "19871125",
+    "fromEmail": "liuloulin2006@sina.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "prpqs2@meantinc.com",
+    "pass": "Bata2",
+    "fromEmail": "prpqs2@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "sobpi11115@meantinc.com",
+    "pass": "123Pssword",
+    "fromEmail": "sobpi11115@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "qttvc2018@meantinc.com",
+    "pass": "69Abc123",
+    "fromEmail": "qttvc2018@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzw35@meantinc.com",
+    "pass": "abc35",
+    "fromEmail": "tzzw35@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "lmik34@meantinc.com",
+    "pass": "lmik123456",
+    "fromEmail": "lmik34@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "h1snx6y6@meantinc.com",
+    "pass": "h1snx6y6",
+    "fromEmail": "h1snx6y6@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "hy1_56br@meantinc.com",
+    "pass": "3y91cra",
+    "fromEmail": "hy1_56br@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "qalyojjuby92@meantinc.com",
+    "pass": "woshixiaohaog92",
+    "fromEmail": "qalyojjuby92@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "ymlbwvcvkq2005@meantinc.com",
+    "pass": "GHQghq2005dyx!",
+    "fromEmail": "ymlbwvcvkq2005@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "liuliangxian10@sina.com",
+    "pass": "116111",
+    "fromEmail": "liuliangxian10@sina.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "t222zz1@meantinc.com",
+    "pass": "bc123",
+    "fromEmail": "t222zz1@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "oeamho83@meantinc.com",
+    "pass": "!oe83amh3o!",
+    "fromEmail": "oeamho83@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "zaereuerueu343@meantinc.com",
+    "pass": "2qAKG9jwZ8Y",
+    "fromEmail": "zaereuerueu343@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "mail4tax.com",
+    "port": 587,
+    "user": "242325769@mail4tax.com",
+    "pass": "Ahmed@1020",
+    "fromEmail": "242325769@mail4tax.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "wvpygmz14@meantinc.com",
+    "pass": "Ekta14",
+    "fromEmail": "wvpygmz14@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "prekkasuiwe2@meantinc.com",
+    "pass": "5AItLlGy0VQ",
+    "fromEmail": "prekkasuiwe2@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "t800zz2@meantinc.com",
+    "pass": "Abc123",
+    "fromEmail": "t800zz2@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "lichen1104@sina.com",
+    "pass": "865518",
+    "fromEmail": "lichen1104@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "xpwcudr2050@meantinc.com",
+    "pass": "xpwcudr1122",
+    "fromEmail": "xpwcudr2050@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "emig.freenet.de",
+    "port": 587,
+    "user": "utenorbert@freenet.de",
+    "pass": "lugunw1961",
+    "fromEmail": "utenorbert@freenet.de",
+    "status": "FAIL",
+    "error": "STARTTLS:587: [Errno -5] No address associated with hostname"
+  },
+  {
+    "host": "emig.freenet.de",
+    "port": 587,
+    "user": "maik-ritschel@freenet.de",
+    "pass": "System2207",
+    "fromEmail": "maik-ritschel@freenet.de",
+    "status": "FAIL",
+    "error": "STARTTLS:587: [Errno -5] No address associated with hostname"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "qngs5u37@meantinc.com",
+    "pass": "Rreeewww",
+    "fromEmail": "qngs5u37@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "zntpb_26@meantinc.com",
+    "pass": "ajay26",
+    "fromEmail": "zntpb_26@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "cccc2012028@meantinc.com",
+    "pass": "202020189Asd123",
+    "fromEmail": "cccc2012028@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwqq40@meantinc.com",
+    "pass": "abc40",
+    "fromEmail": "tzzwqq40@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "t800z5@meantinc.com",
+    "pass": "bc123",
+    "fromEmail": "t800z5@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "hcj27@sina.com",
+    "pass": "123456",
+    "fromEmail": "hcj27@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "cccc201202011@meantinc.com",
+    "pass": "202020189sd123",
+    "fromEmail": "cccc201202011@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "lmik32@meantinc.com",
+    "pass": "lmik123456",
+    "fromEmail": "lmik32@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "aa893c71@meantinc.com",
+    "pass": "rF410Et",
+    "fromEmail": "aa893c71@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "w_m2zup0@meantinc.com",
+    "pass": "generic123",
+    "fromEmail": "w_m2zup0@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tyronestarz@meantinc.com",
+    "pass": "68677676",
+    "fromEmail": "tyronestarz@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "wlnuvc1970@meantinc.com",
+    "pass": "123wln6u1vc123",
+    "fromEmail": "wlnuvc1970@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "emig.freenet.de",
+    "port": 587,
+    "user": "sarikanarya2022@freenet.de",
+    "pass": "Gladbach1966",
+    "fromEmail": "sarikanarya2022@freenet.de",
+    "status": "FAIL",
+    "error": "STARTTLS:587: [Errno -5] No address associated with hostname"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "sunteam11@sina.com",
+    "pass": "zhanghaibo",
+    "fromEmail": "sunteam11@sina.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "alybymvk1972@meantinc.com",
+    "pass": "amiamiami12344",
+    "fromEmail": "alybymvk1972@meantinc.com",
+    "status": "FAIL",
+    "error": "STARTTLS:587: Connection unexpectedly closed"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "born8421@sina.com",
+    "pass": "201302",
+    "fromEmail": "born8421@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "hark666@sina.com",
+    "pass": "666666",
+    "fromEmail": "hark666@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "sonaaalghad.com",
+    "port": 587,
+    "user": "nivin.g@sonaaalghad.com",
+    "pass": "0554058741",
+    "fromEmail": "nivin.g@sonaaalghad.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: Incorrect authentication data"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "qalyojjuby27@meantinc.com",
+    "pass": "woshixiaohaog27",
+    "fromEmail": "qalyojjuby27@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "t800zzw916@meantinc.com",
+    "pass": "bc123",
+    "fromEmail": "t800zzw916@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "caucer2006@meantinc.com",
+    "pass": "CauCer2006",
+    "fromEmail": "caucer2006@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "ronaldoamman5@meantinc.com",
+    "pass": "ATf71rDlA6Q",
+    "fromEmail": "ronaldoamman5@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "zwq2010@meantinc.com",
+    "pass": "bc123",
+    "fromEmail": "zwq2010@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "lmik4@meantinc.com",
+    "pass": "_lmik123456",
+    "fromEmail": "lmik4@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "liuke33123@sina.com",
+    "pass": "65326696wa",
+    "fromEmail": "liuke33123@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "bjfwlg@sina.com",
+    "pass": "40634063",
+    "fromEmail": "bjfwlg@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "wwuylzlxam2017@meantinc.com",
+    "pass": "wwuylzlxm23",
+    "fromEmail": "wwuylzlxam2017@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "imgcspa.com",
+    "port": 587,
+    "user": "byh11073@imgcspa.com",
+    "pass": "jia-3688922",
+    "fromEmail": "byh11073@imgcspa.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: auth failed (account disabled)"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "alybymvk0000@meantinc.com",
+    "pass": "Amiamiami0000",
+    "fromEmail": "alybymvk0000@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwq2011@meantinc.com",
+    "pass": "Abc123",
+    "fromEmail": "tzzwq2011@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "qalyojjuby109@meantinc.com",
+    "pass": "woshixiaohaog20213",
+    "fromEmail": "qalyojjuby109@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "moon-incorporation.com",
+    "port": 587,
+    "user": "babdelkrim@moon-incorporation.com",
+    "pass": "abdelkrim@123456",
+    "fromEmail": "babdelkrim@moon-incorporation.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: Incorrect authentication data"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "wvpygm8@meantinc.com",
+    "pass": "Ekt12",
+    "fromEmail": "wvpygm8@meantinc.com",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "black_heigang@sina.com",
+    "pass": "chengang",
+    "fromEmail": "black_heigang@sina.com",
+    "status": "FAIL",
+    "error": "AUTH_FAIL: 5.7.12 SMTP access disabled"
+  }
+]

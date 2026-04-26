@@ -1,0 +1,34 @@
+Hello from the D’CENT team,
+We are excited to announce our latest firmware update, v2.36.0, which takes your Biometric Wallet’s security and reliability to the next level. This release addresses key user feedback by simplifying the update process and strengthening the device against emerging vulnerabilities.
+
+Here is what’s new:
+
+Bridge-less Updates: You no longer need to install extra "bridge" software. You can now update directly through your browser for a faster, more stable experience.
+
+Security Hardening: We have implemented major security upgrades to lock down NPM-related vulnerabilities and provide zero-day protection.
+
+Future-Proofing: This update includes cryptographic enhancements to better prepare for emerging quantum computing threats.
+
+Improved Stability: We’ve fixed connection glitches and "device not found" errors for smoother transaction and account management.
+
+Expanded Asset Support: Added support for fresh tokens so you can manage more assets directly on your wallet.
+
+We strongly recommend that every D’CENT user installs this update. It is quick, straightforward, and ensures your digital assets stay protected with the most modern security features available.
+
+How to Update:
+
+Download, Install, then Connect your wallet to your PC using the original USB cable to sync update with your device.
+
+Visit the official firmware update page at: https://download.dcent-firmware.com
+
+No additional step is required.
+
+Your security stays up-to-date with zero hassle.
+
+Stay safe,
+D’CENT Wallet Team
+
+D’CENT by IoTrust
+7th Floor, 17, Teheran-ro 6-gil, Gangnam-gu, Seoul, Republic of Korea
+You received this email because you are a D’CENT wallet owner or subscribed to our updates.
+To unsubscribe, please visit: https://dcentwallet.com/unsubscribe

@@ -1,0 +1,3 @@
+Hello #NAME,
+
+Your email: #EMAIL

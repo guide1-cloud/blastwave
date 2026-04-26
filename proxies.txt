@@ -1,0 +1,11 @@
+# BlastWave Proxy Configuration
+# Formats: host:port | host:port:user:pass | socks5://host:port | socks5://user:pass@host:port
+# One proxy per line. Lines starting with # are ignored.
+http://31.204.31.223:5432:g5wqe:unycyuxu
+http://31.204.29.70:5432:g110l:gj594xhu
+http://31.204.31.65:5432:ymxgr:17kw3aa9
+
+
+
+
+

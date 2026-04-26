@@ -1,0 +1,44 @@
+[
+  {
+    "host": "phoenix.com.my",
+    "port": 465,
+    "user": "admin@phoenix.com.my",
+    "pass": "Phoenix-002",
+    "fromEmail": "admin@phoenix.com.my"
+  },
+  {
+    "host": "ssl0.ovh.net",
+    "port": 465,
+    "user": "aurore.sutter@imro.pro",
+    "pass": "ISJC3U&ny5W",
+    "fromEmail": "aurore.sutter@imro.pro"
+  },
+  {
+    "host": "hyetelx.com",
+    "port": 465,
+    "user": "sarmad.waseem@hyetelx.com",
+    "pass": "S@rm@d.waseem6",
+    "fromEmail": "sarmad.waseem@hyetelx.com"
+  },
+  {
+    "host": "mail.beimel.net",
+    "port": 465,
+    "user": "antje@beimel.net",
+    "pass": "start,123",
+    "fromEmail": "antje@beimel.net"
+  },
+  {
+    "host": "ssl0.ovh.net",
+    "port": 465,
+    "user": "anaelle.buschmann@imro.pro",
+    "pass": "0Z&gU@L*Am",
+    "fromEmail": "anaelle.buschmann@imro.pro"
+  },
+  {
+    "host": "lavishblade.com",
+    "port": 465,
+    "user": "wholesale@lavishblade.com",
+    "pass": "Hashir@0800808001",
+    "fromEmail": "wholesale@lavishblade.com"
+  }
+]

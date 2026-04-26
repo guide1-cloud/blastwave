@@ -1,0 +1,18 @@
+{
+  "fromName": "Digital Ascension Group",
+  "subject": "Introducing the DAG Desktop App: Your Digital Wealth Command Center",
+  "replyToEmail": "",
+  "smtpRotate": 1,
+  "proxyEnabled": 0,
+  "proxyRotation": 3,
+  "attachment": 0,
+  "delaySec": 2,
+  "threads": 5,
+  "headerPriority": 2,
+  "letterType": 1,
+  "rotateLetters": 1,
+  "rotateSubjects": 1,
+  "rotateFromNames": 0,
+  "rotateReplyTo": 0,
+  "timezone": "UTC"
+}

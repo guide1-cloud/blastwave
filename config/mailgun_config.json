@@ -1,0 +1,5 @@
+{
+  "api_key": "YOUR_MAILGUN_API_KEY",
+  "domain": "mg.yourdomain.com",
+  "fromEmail": "you@yourdomain.com"
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "aac122@meantinc.com",
+    "pass": "rF410Et",
+    "fromEmail": "aac122@meantinc.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwqq25@meantinc.com",
+    "pass": "abc25",
+    "fromEmail": "tzzwqq25@meantinc.com"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "jxr807@sina.com",
+    "pass": "83526259",
+    "fromEmail": "jxr807@sina.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "aa89_3c6@meantinc.com",
+    "pass": "rF410Et",
+    "fromEmail": "aa89_3c6@meantinc.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "pdjnnaa2019@meantinc.com",
+    "pass": "Shati2019",
+    "fromEmail": "pdjnnaa2019@meantinc.com"
+  },
+  {
+    "host": "newmyanmarfoundation.info",
+    "port": 587,
+    "user": "it.support@newmyanmarfoundation.info",
+    "pass": "Anticoup2021",
+    "fromEmail": "it.support@newmyanmarfoundation.info"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzz29@meantinc.com",
+    "pass": "abc29",
+    "fromEmail": "tzz29@meantinc.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "t800zz114@meantinc.com",
+    "pass": "bc123",
+    "fromEmail": "t800zz114@meantinc.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "tzzwq51@meantinc.com",
+    "pass": "abc51",
+    "fromEmail": "tzzwq51@meantinc.com"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "hb521@sina.com",
+    "pass": "810521",
+    "fromEmail": "hb521@sina.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "lywxz3p10j@meantinc.com",
+    "pass": "iAMmuslim123",
+    "fromEmail": "lywxz3p10j@meantinc.com"
+  },
+  {
+    "host": "smtp.sina.com",
+    "port": 587,
+    "user": "liuloulin2006@sina.com",
+    "pass": "19871125",
+    "fromEmail": "liuloulin2006@sina.com"
+  },
+  {
+    "host": "srv4.rejecthost.com",
+    "port": 587,
+    "user": "prpqs2@meantinc.com",
+    "pass": "Bata2",
+    "fromEmail": "prpqs2@meantinc.com"
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "serverToken": "YOUR_POSTMARK_SERVER_TOKEN",
+  "fromEmail": "you@yourdomain.com"
+}

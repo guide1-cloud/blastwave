@@ -1,0 +1,37 @@
+[
+  {
+    "host": "smtp.csdu.it",
+    "port": "587",
+    "user": "info@csdu.it",
+    "pass": "csdu2015",
+    "fromEmail": "info@csdu.it"
+  },
+  {
+    "host": "smtp.mhmaterahotel.com",
+    "port": "587",
+    "user": "info@mhmaterahotel.com",
+    "pass": "mhmaterahotel17",
+    "fromEmail": "info@mhmaterahotel.com"
+  },
+  {
+    "host": "smtp.danylu.it",
+    "port": "587",
+    "user": "info@danylu.it",
+    "pass": "danylu80",
+    "fromEmail": "info@danylu.it"
+  },
+  {
+    "host": "smtp.altagamma.eu",
+    "port": "587",
+    "user": "info@altagamma.eu",
+    "pass": "altagamma17",
+    "fromEmail": "info@altagamma.eu"
+  },
+  {
+    "host": "b4b.com.pl",
+    "port": "25",
+    "user": "biuro@b4b.com.pl",
+    "pass": "b4b123!@#",
+    "fromEmail": "biuro@b4b.com.pl"
+  }
+]

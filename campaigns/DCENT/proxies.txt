@@ -1,0 +1,15 @@
+# One proxy per line: host:port  or  user:pass@host:port
+# Prefix with socks5:// for SOCKS5 proxies
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-d6032gtr-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-oqxgdvo2-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-f4n4bvut-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-f7saraq1-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-ynwde90b-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-mwmohm7y-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-xtvju4an-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-8k9hg1al-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-rf11d7ur-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-xnqnmr30-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-25wawuv4-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-i9itpqg2-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-3i4w7nij-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800

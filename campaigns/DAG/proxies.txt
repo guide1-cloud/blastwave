@@ -1,0 +1,10 @@
+# host:port or user:pass@host:port
+
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-7de52f74-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-yhsypqyz-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-r5ff7stk-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-2cvqu3an-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-h6fdrelf-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-qbxzzkrz-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-pe7ofgtm-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800
+socks5://user-hrdS0gDtcbpIsNIn-type-residential-session-9gvhg2ii-country-US-city-New_York-rotation-0:dmZkNzM9NpkGL38I@geo.g-w.info:10800

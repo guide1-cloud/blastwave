@@ -1,0 +1,19 @@
+{
+  "fromName": "Campaign Sender",
+  "subject": "Important Update",
+  "replyToEmail": "",
+  "smtpRotate": 1,
+  "proxyEnabled": 0,
+  "proxyRotation": 1,
+  "attachment": 0,
+  "delaySec": 2,
+  "threads": 5,
+  "headerPriority": 2,
+  "letterType": 1,
+  "rotateLetters": 1,
+  "rotateSubjects": 1,
+  "rotateFromNames": 0,
+  "rotateReplyTo": 0,
+  "timezone": "UTC",
+  "autoCheckEvery": 100
+}

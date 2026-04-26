@@ -1,0 +1,2 @@
+# One proxy per line: host:port | user:pass@host:port
+# Prefix socks5:// for SOCKS5, http:// for HTTP proxy

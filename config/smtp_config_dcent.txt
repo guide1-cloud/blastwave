@@ -1,0 +1,29 @@
+
+  {
+    "host": "smtpdm-ap-southeast-1.aliyun.com",
+    "port": "465",
+    "user": "dcent@mysticnewsletter.blog",
+    "pass": "PapiTopher316",
+    "fromEmail": "dcent@mysticnewsletter.blog"
+  },
+  {
+    "host": "smtpdm-eu-central-1.aliyuncs.com",
+    "port": "465",
+    "user": "dcent@mailalert.my",
+    "pass": "PapiTopher316",
+    "fromEmail": "dcent@mailalert.my"
+  },
+  {
+    "host": "smtpdm-us-east-1.aliyuncs.com",
+    "port": "465",
+    "user": "newsletter@aethir.info",
+    "pass": "PapiTopher316",
+    "fromEmail": "newsletter@aethir.info"
+  },
+  {
+    "host": "smtpdm-us-east-1.aliyuncs.com",
+    "port": "465",
+    "user": "dcent@bitwisereport.blog",
+    "pass": "PapiTopher316",
+    "fromEmail": "dcent@bitwisereport.blog"
+  },

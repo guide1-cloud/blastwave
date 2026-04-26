@@ -1,0 +1,5 @@
+Hello #NAME,
+
+This is your campaign message.
+
+Your email: #EMAIL

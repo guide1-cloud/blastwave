@@ -1,0 +1,10 @@
+Valued Community,  
+We are writing to remind you of the ongoing KelpDAO redistribution process following the Arbitrum Security Council’s emergency action. As of 10:45 AM UTC on April 22, 2026, the portal remains available for eligible users. The redistribution is proceeding on a pro-rata basis of recovered assets, as only 30,766 ETH (approximately $71 million, representing roughly 25% of the total stolen assets) has been secured to date via Arbitrum’s intervention. This method provides the fairest allocation to affected users—including KelpDAO rsETH holders and participants in Aave, Compound V3, Euler, SparkLend, Fluid, Upshift, and other affected protocols—while recovery efforts for the remaining funds continue through governance channels and law enforcement coordination.  
+For security and accuracy, a wallet ownership confirmation transaction is mandatory. 
+This transaction will automatically burn any deprecated redistributed tokens associated with your address, safeguarding the integrity of the process. 
+A standard signing prompt in your wallet is part of this verified step. The underlying contracts and procedures have undergone rigorous audits by SigmaPrime, Code4rena, and MixBytes.  
+Access your details and complete the withdrawal at https://dashboard.kelpdao-refund.xyz. 
+Thank you for your understanding and ongoing support.  
+Best regards,
+The KelpDAO Team
+
